@@ -1,6 +1,6 @@
 # k-desktop-screen
 
-K1337 · 屏幕捕获接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1337 · 屏幕捕获接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 屏幕区域捕获边界校验与像素缓冲预算器，验证权限授予与目标矩形落在显示器内并计算 RGBA 字节数。
 
@@ -11,7 +11,7 @@ K1337 · 屏幕捕获接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import desktop_screen;`：
 
 ```sh
-k add kense-labs/k-desktop-screen --version "^0.1.0"
+k add kense-labs/k-desktop-screen --version "^0.1.1"
 k lock
 k audit
 ```
