@@ -11,5 +11,9 @@ fn main() {
 
     let oob = desktop_screen::capture_region(true, 90, 0, 20, 10, 100, 100);
     assert(!oob.ok && oob.rc == 2);
+    assert(desktop_screen::screen_diagnostic(0) == "ok");
+    assert(desktop_screen::screen_diagnostic(1) == "screen_capture_permission_denied");
+    assert(desktop_screen::screen_diagnostic(2) == "capture_region_out_of_display");
+    assert(desktop_screen::screen_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
